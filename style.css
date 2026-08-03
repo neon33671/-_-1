@@ -1,0 +1,14 @@
+h1{
+    text-align:center;   
+    color:green;
+}
+img{
+    width: 500px;
+    height: 400px;
+}
+h2{
+    color:red;
+}
+span{
+    background-color: lightblue;
+}
